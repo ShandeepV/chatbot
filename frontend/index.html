@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NabhaEduConnect Offline</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="container">
+    <h1>NabhaEduConnect Offline</h1>
+
+    <div class="mode-selection">
+      <label>Select Mode:</label>
+      <select id="mode-select">
+        <option value="">--Choose--</option>
+        <option value="student">Student (Read Only)</option>
+        <option value="staff">Staff (Upload Lessons)</option>
+      </select>
+    </div>
+
+    <div class="controls" id="controls" style="display:none;">
+      <label for="class-select">Select Class:</label>
+      <select id="class-select">
+        <option value="">--Choose--</option>
+        <option value="class5">Class 5</option>
+        <option value="class6">Class 6</option>
+        <option value="class7">Class 7</option>
+        <option value="class8">Class 8</option>
+      </select>
+
+      <label for="subject-select">Select Subject:</label>
+      <select id="subject-select">
+        <option value="">--Choose--</option>
+        <option value="maths">Maths</option>
+        <option value="science">Science</option>
+        <option value="english">English</option>
+        <option value="social">Social Science</option>
+      </select>
+
+      <!-- Staff Upload -->
+      <div id="upload-section" style="display:none;">
+        <label for="doc-input">Upload Lesson (.docx):</label>
+        <input type="file" id="doc-input" accept=".docx">
+      </div>
+
+      <button id="load-btn">Load Lesson</button>
+    </div>
+
+    <div id="lesson-container"></div>
+  </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.2/mammoth.browser.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/idb/build/iife/index-min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
